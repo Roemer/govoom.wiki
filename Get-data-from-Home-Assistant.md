@@ -2,8 +2,7 @@ If you want to get some data from Home Assistant, you can easily fetch them via 
 
 Here is some go code that does this:
 
-```
-
+```go
 var haToken = "<yourHomeAssistantToken>"
 var haUrl = "<yourHomeAssistantUrl>" // eg. https://my-homeassistant.com
 
